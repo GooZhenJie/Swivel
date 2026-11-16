@@ -118,7 +118,7 @@ one, and never trigger a switch unprompted.
   must be dropped, and `CONTRIBUTING.md` requires one change per PR plus a manual test plan.
 - No AI attribution in commit messages, no `Co-Authored-By: Claude`, no "Generated with" footers.
 - Commit messages follow Conventional Commits as specified in
-  `/Volumes/T9/Documents/www/confstack-data/shared/rasa/rules/git-commit-message.mdc`; read that
+  `/Volumes/T9/Documents/www/confstack-data/shared/common/rules/git-commit-message.mdc`; read that
   file before writing one.
 - No code comments unless the owner explicitly asks for them.
 - Agents commit and push their own changes to `origin feature/auto-mirror-on-switch` without asking
