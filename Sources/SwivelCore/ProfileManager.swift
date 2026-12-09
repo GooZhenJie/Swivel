@@ -103,6 +103,8 @@ final class ProfileManager {
         // Group 2 — huge, not session
         "vm_bundles",
         "Cache",
+        "Cache.noindex",
+        "Cache.set-aside.noindex",
         "Code Cache",
         "local-agent-mode-sessions",
 
@@ -110,6 +112,8 @@ final class ProfileManager {
         "GPUCache",
         "DawnWebGPUCache",
         "DawnGraphiteCache",
+        "GraphiteDawnCache",
+        "GPUPersistentCache",
         "Shared Dictionary",
 
         // Error telemetry / crash state — not session
