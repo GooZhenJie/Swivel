@@ -511,6 +511,7 @@ final class ProfileManager {
             // Claude's live directory.
             if entry.lastPathComponent == Self.manifestFileName { continue }
             let name = entry.lastPathComponent
+            if excludedItems.contains(name) { continue }
             do {
                 try fm.copyItem(at: entry, to: staging.appendingPathComponent(name))
             } catch {
